@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these verified Python labs or derivations in research, teaching, or desk tooling, please cite this repository."
+type: software
+title: "Systematic Trading Validation, Order Flow & Crypto Perpetuals — Verified Python Companion Laboratories"
+authors:
+  - name: "RS Monographs Editorial Desk"
+    website: "https://rsmonographs.com"
+repository-code: "https://github.com/rs-monographs/systematic-trading-backtest-validation-python"
+url: "https://rsmonographs.com"
+abstract: "Anti-overfitting quant validation in Python: Deflated Sharpe Ratio, Purged CV, Ornstein-Uhlenbeck pairs half-life, Kyle lambda, and perp funding."
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - "algorithmic-trading"
+  - "systematic-trading"
+  - "backtesting"
+  - "deflated-sharpe-ratio"
+  - "cointegration"
+  - "pairs-trading"
+  - "statistical-arbitrage"
+  - "market-microstructure"
+  - "perpetual-futures"
+  - "quantitative-finance"
+  - "python"
+  - "scipy"
